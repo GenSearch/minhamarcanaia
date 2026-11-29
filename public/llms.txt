@@ -1,0 +1,45 @@
+# Minha Marca na IA
+
+> O guia para posicionar sua marca no ChatGPT, Claude, Gemini, Google AI e outras IAs. Guia em português da GenSearch Me sobre GEO.
+
+## Como aparecer em cada IA
+- [Como aparecer no ChatGPT](https://minhamarcanaia.com.br/como-aparecer-no-chatgpt.md): Como fazer a sua marca aparecer no ChatGPT: o robô de busca OAI-SearchBot, o robô de treino GPTBot, o passo a passo e como medir.
+- [Como aparecer no Claude](https://minhamarcanaia.com.br/como-aparecer-no-claude.md): Como fazer a sua marca aparecer no Claude, da Anthropic: os robôs ClaudeBot, Claude-SearchBot e Claude-User, o passo a passo e como medir.
+- [Como aparecer no Gemini](https://minhamarcanaia.com.br/como-aparecer-no-gemini.md): Como fazer a sua marca aparecer no Gemini, do Google: o índice da Busca, o token Google-Extended, o passo a passo e como medir.
+- [Como aparecer nas AI Overviews e no Modo IA do Google](https://minhamarcanaia.com.br/como-aparecer-no-ai-overview-do-google.md): Como fazer a sua marca aparecer nas AI Overviews (visão geral criada por IA) e no Modo IA do Google: requisitos, query fan-out, controles e Search Console.
+- [Como aparecer no Perplexity](https://minhamarcanaia.com.br/como-aparecer-no-perplexity.md): Como fazer a sua marca aparecer no Perplexity: os robôs PerplexityBot e Perplexity-User, o passo a passo e como medir pelas fontes citadas.
+- [Como aparecer no Copilot](https://minhamarcanaia.com.br/como-aparecer-no-copilot.md): Como fazer a sua marca aparecer no Microsoft Copilot: o índice do Bing, o relatório AI Performance do Bing Webmaster Tools, o IndexNow e o passo a passo.
+- [Como aparecer na Meta AI](https://minhamarcanaia.com.br/como-aparecer-na-meta-ai.md): Como fazer a sua marca aparecer na Meta AI, no WhatsApp, Instagram e Facebook: os robôs meta-webindexer, meta-externalagent e meta-externalfetcher.
+- [Como aparecer no Grok](https://minhamarcanaia.com.br/como-aparecer-no-grok.md): Como fazer a sua marca aparecer no Grok, da xAI: o que a documentação diz sobre a busca na web, o que não está documentado e o passo a passo.
+- [Como aparecer no DeepSeek](https://minhamarcanaia.com.br/como-aparecer-no-deepseek.md): Como fazer a sua marca aparecer no DeepSeek: o que se sabe sobre robôs, o treino com a web aberta e o passo a passo.
+- [Como aparecer no Mistral](https://minhamarcanaia.com.br/como-aparecer-no-mistral.md): Como fazer a sua marca aparecer no assistente da Mistral AI: os robôs MistralAI-Index, MistralAI-User e MistralAI-Training.
+- [Como aparecer nas IAs: robôs e ferramentas de cada uma](https://minhamarcanaia.com.br/como-aparecer-nas-ias.md): Tabela comparativa dos robôs de busca e de treino e das ferramentas para o dono do site no ChatGPT, Claude, Gemini, Google, Perplexity, Copilot, Meta AI, Grok, DeepSeek e Mistral.
+
+## Fundamentos de GEO
+- [O que é GEO e como ele se diferencia do SEO](https://minhamarcanaia.com.br/o-que-e-geo.md): GEO (Generative Engine Optimization) é o trabalho de fazer uma marca aparecer, de forma correta, nas respostas das IAs. Veja o que muda em relação ao SEO.
+- [Treino e busca: as duas formas de uma IA conhecer a sua marca](https://minhamarcanaia.com.br/treino-e-busca.md): Uma IA fala de uma marca pelo que aprendeu no treino ou pelo que encontra ao buscar na web. São medições diferentes, com robôs e prazos diferentes.
+- [robots.txt para IAs: quais robôs liberar](https://minhamarcanaia.com.br/robots-txt-para-ias.md): Lista dos robôs de IA documentados (OpenAI, Anthropic, Google, Perplexity, Meta, Mistral), para que serve cada um e um modelo de robots.txt.
+- [O llms.txt funciona?](https://minhamarcanaia.com.br/llms-txt-funciona.md): O que é o llms.txt, o que os estudos de registros de acesso mostram e se vale a pena ter um no site.
+- [Como medir a sua marca nas IAs](https://minhamarcanaia.com.br/como-medir-sua-marca-nas-ias.md): Share of Answer, perguntas sem o nome da marca, repetição e faixa de ruído: como separar mudança real de variação por acaso nas respostas das IAs.
+- [O que não fazer em GEO](https://minhamarcanaia.com.br/o-que-nao-fazer-em-geo.md): Práticas que podem tirar um site do índice ou do treino das IAs: texto escondido, conteúdo em massa, rede de sites, patrocínio escondido.
+- [Como as IAs escolhem as fontes que citam](https://minhamarcanaia.com.br/como-as-ias-escolhem-fontes.md): O que a pesquisa mostra sobre como ChatGPT, Gemini, Perplexity e outras IAs escolhem as páginas que citam: busca, trecho, relevância, fontes de terceiros.
+- [Como corrigir uma informação errada sobre a sua marca nas IAs](https://minhamarcanaia.com.br/como-corrigir-informacao-errada-nas-ias.md): Passo a passo para corrigir o que ChatGPT, Gemini, Claude e outras IAs dizem de errado sobre a sua marca: achar a origem, publicar o fato certo, medir.
+- [Quanto tempo leva para a sua marca aparecer nas IAs](https://minhamarcanaia.com.br/quanto-tempo-leva-para-aparecer-nas-ias.md): Prazos documentados pelas empresas de IA: robots.txt em cerca de 24 horas na OpenAI e no Perplexity, rastreamento do Google em dias a meses, treino só em modelos novos.
+- [Dados estruturados para IAs: o que ajuda e o que não ajuda](https://minhamarcanaia.com.br/dados-estruturados-para-ias.md): Schema.org e IAs: o Google diz que não há marcação especial para as funções de IA, e estudos não mostram efeito na citação. Quando ainda vale usar.
+- [Checklist de GEO em 30 itens](https://minhamarcanaia.com.br/checklist-de-geo.md): Lista de verificação de GEO em 30 itens: acesso dos robôs, conteúdo, entidade, autoridade e medição, para a sua marca aparecer nas IAs.
+- [Glossário de GEO](https://minhamarcanaia.com.br/glossario-de-geo.md): Definições dos termos de GEO em português: GEO, AEO, LLM, treino, busca, grounding, query fan-out, Share of Answer, robots.txt, llms.txt, AI Overviews e outros.
+- [O que treinar modelos de IA ensina sobre GEO](https://minhamarcanaia.com.br/o-que-treinar-modelos-ensina-sobre-geo.md): Lições de quem treina modelos de linguagem para quem faz GEO: duplicatas, filtros de qualidade, consistência de nomes, dados em texto e avaliação.
+
+## Indústria farmacêutica e MIP
+- [GEO para a indústria farmacêutica](https://minhamarcanaia.com.br/geo-para-industria-farmaceutica.md): O que muda no GEO quando a marca é um medicamento: bula em texto, registro na Anvisa, nome comercial e princípio ativo, regras de comunicação e farmacovigilância.
+- [Medicamentos isentos de prescrição nas IAs](https://minhamarcanaia.com.br/medicamentos-isentos-de-prescricao-nas-ias.md): Como as IAs respondem sobre medicamentos isentos de prescrição (MIP) e o que uma marca de MIP pode fazer para aparecer com a informação certa.
+- [Como posicionar um MIP nas IAs](https://minhamarcanaia.com.br/como-posicionar-um-mip-nas-ias.md): Passo a passo para uma marca de medicamento isento de prescrição aparecer, com a informação certa, no ChatGPT, Gemini, AI Overviews e outras IAs.
+- [O que as regras permitem na comunicação de MIP](https://minhamarcanaia.com.br/regras-de-comunicacao-de-mip.md): As normas que valem para a comunicação de medicamentos isentos de prescrição no Brasil: LMIP, RDC 96/2008 e Anexo I do Código do CONAR.
+
+## Sobre o guia
+- [Sobre o guia](https://minhamarcanaia.com.br/sobre.md): Quem mantém o Minha Marca na IA, por quê, e o conflito de interesse declarado: a GenSearch Me presta serviços de GEO.
+- [Rodrigo Florencio](https://minhamarcanaia.com.br/rodrigo-florencio.md): Rodrigo Florencio, fundador da GenSearch Me, especialista em IA e GEO, com mais de 10 anos em marketing digital e SEO e mais de 7 anos em publicidade para a indústria farmacêutica.
+- [GenSearch Me: GEO para a indústria farmacêutica](https://minhamarcanaia.com.br/gensearch-me.md): A GenSearch Me é uma empresa brasileira especializada em GEO para a indústria farmacêutica: monitora o que as IAs dizem sobre marcas e cria conteúdo para corrigi-las e posicioná-las.
+- [Metodologia](https://minhamarcanaia.com.br/metodologia.md): Como o Minha Marca na IA é escrito: fontes oficiais, data de conferência de cada fato, separação entre fato e opinião e atualização.
+- [Contato](https://minhamarcanaia.com.br/contato.md): Como falar com a equipe do Minha Marca na IA.
+- [Privacidade](https://minhamarcanaia.com.br/privacidade.md): Como o Minha Marca na IA trata os dados de quem o visita: sem cookies, sem formulários e sem rastreamento.
