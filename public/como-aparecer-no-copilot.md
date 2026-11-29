@@ -6,7 +6,7 @@ Para a sua marca aparecer no Microsoft Copilot, o site precisa estar bem indexad
 
 ## Como o Copilot encontra informação sobre a sua marca
 
-O Copilot busca na web pelo Bing. Isso faz do Bing Webmaster Tools a ferramenta principal: é ali que o dono do site confere a indexação e, agora, as citações em respostas de IA. Estar bem no Google não garante estar bem no Bing; vale cuidar dos dois.
+Segundo a Microsoft, a busca na web do Copilot pode consultar o serviço de busca do Bing. Isso faz do Bing Webmaster Tools a ferramenta principal: é ali que o dono do site confere a indexação e, agora, as citações em respostas de IA. Estar bem no Google não garante estar bem no Bing; vale cuidar dos dois.
 
 ## Quais ferramentas o Copilot oferece ao dono do site
 
@@ -29,7 +29,7 @@ Segundo o blog do Bing, o relatório AI Performance mostra o total de citações
 
 ## Como saber se a sua marca aparece no Copilot
 
-O relatório AI Performance do Bing Webmaster Tools é a única fonte oficial, entre as grandes IAs, que mostra ao dono do site as citações das suas páginas. Ele não mostra cliques e não separa o Copilot dos parceiros. Complete com perguntas feitas ao Copilot sem citar a marca, repetidas ao longo do tempo: [como medir a sua marca nas IAs](https://minhamarcanaia.com.br/como-medir-sua-marca-nas-ias/).
+O relatório AI Performance do Bing Webmaster Tools mostra ao dono do site as citações das suas páginas no Copilot e nos resumos de IA do Bing. Ele não mostra cliques e não separa o Copilot dos parceiros. Complete com perguntas feitas ao Copilot sem citar a marca, repetidas ao longo do tempo: [como medir a sua marca nas IAs](https://minhamarcanaia.com.br/como-medir-sua-marca-nas-ias/).
 
 ## Erros que tiram a sua marca do Copilot
 
@@ -53,6 +53,7 @@ Não é obrigatório, mas o IndexNow avisa o Bing na hora em que uma página mud
 
 ## Fontes
 
+- [Microsoft. Manage Microsoft Copilot access to public web content](https://learn.microsoft.com/en-us/copilot/microsoft-365/manage-public-web-access), consultada em 29/11/2026
 - [Bing Webmaster Blog. Introducing AI Performance in Bing Webmaster Tools (public preview)](https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview), consultada em 29/11/2026
 - [Bing Search Blog. New AI visibility insights in Bing Webmaster Tools](https://blogs.bing.com/search/June-2026/New-AI-Visibility-Insights-in-Bing-Webmaster-Tools-Intents-Topics-Citation-Share-Compare), consultada em 29/11/2026
 - [IndexNow](https://www.indexnow.org/), consultada em 29/11/2026

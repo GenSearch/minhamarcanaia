@@ -34,10 +34,12 @@ Na indústria farmacêutica, GEO é fazer as IAs responderem certo sobre medicam
 
 A Anvisa mantém consultas públicas de produtos registrados. Quando a informação oficial está em texto e aberta aos robôs, as IAs têm de onde tirar o fato certo; quando está em imagem, em PDF escaneado ou atrás de sistemas que os robôs não leem, elas completam com outras fontes.
 
+Num teste da GenSearch Me em 29/11/2026, o robots.txt do sistema de consultas da Anvisa não bloqueava robôs, mas a página respondia com uma proteção anti-robô. Na prática, a informação oficial pode não chegar às IAs por esse caminho, o que torna ainda mais importante que o site da marca traga os dados do registro em texto aberto.
+
 ## Fontes
 
-- [Anvisa. RDC 96/2008, propaganda, publicidade e informação de medicamentos](https://www.gov.br/anvisa/pt-br), consultada em 15/11/2026
-- [Anvisa. Lista de Medicamentos Isentos de Prescrição: IN 285/2024, atualizada pelas IN 388/2025 e IN 404/2025](https://www.gov.br/anvisa/pt-br), consultada em 15/11/2026
+- [Anvisa. RDC 96/2008, propaganda, publicidade e informação de medicamentos (texto original na Biblioteca Virtual em Saúde)](https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2008/res0096_17_12_2008.html), consultada em 29/11/2026
+- [Anvisa. Lista de Medicamentos Isentos de Prescrição: IN 285/2024, atualizada pelas IN 388/2025 e IN 404/2025](https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/medicamentos/medicamentos-isentos-de-prescricao/lista-de-medicamentos-isentos-de-prescricao-lmip), consultada em 29/11/2026
 - [Anvisa. Consultas de produtos registrados](https://consultas.anvisa.gov.br/), consultada em 29/11/2026
 - [Ahrefs. Experimento com uma marca inventada e oito IAs (10/12/2025)](https://ahrefs.com/blog/ai-vs-made-up-brand-experiment/), consultada em 22/11/2026
 

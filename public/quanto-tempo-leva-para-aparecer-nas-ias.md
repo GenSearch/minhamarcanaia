@@ -13,7 +13,6 @@ Na busca das IAs, uma mudança pode aparecer em dias ou semanas; no treino, só 
 | Robôs da Meta lerem o robots.txt novo | Guardam o arquivo por até 24 horas | Meta |
 | Google rastrear de novo uma página pedida | De dias a meses | Google |
 | Bing receber o aviso de página nova | Na hora, pelo IndexNow | IndexNow |
-| Dados do relatório AI Performance do Bing | Cerca de 24 horas para começar | Bing Webmaster Blog |
 | Conteúdo novo entrar no conhecimento do modelo | Só no próximo modelo, em geral meses | Funcionamento do treino |
 
 ## Por que o treino demora

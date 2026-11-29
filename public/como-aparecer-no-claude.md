@@ -42,7 +42,7 @@ Faça as perguntas do seu cliente ao Claude com a busca ligada e desligada, sem 
 
 ## Medicamentos isentos de prescrição no Claude
 
-Em perguntas de saúde, o Claude tende a indicar a busca por um profissional e a citar princípios ativos. Para um medicamento isento de prescrição, ajuda ter uma página clara com marca, princípio ativo, indicação conforme a bula e registro. Ver [medicamentos isentos de prescrição nas IAs](https://minhamarcanaia.com.br/medicamentos-isentos-de-prescricao-nas-ias/).
+Em perguntas de saúde, as respostas das IAs costumam citar princípios ativos e sugerir procurar um profissional. Para um medicamento isento de prescrição, ajuda ter uma página clara com marca, princípio ativo, indicação conforme a bula e registro. Ver [medicamentos isentos de prescrição nas IAs](https://minhamarcanaia.com.br/medicamentos-isentos-de-prescricao-nas-ias/).
 
 ## Perguntas frequentes sobre o Claude
 

@@ -13,7 +13,7 @@
 - [Como aparecer no Grok](https://minhamarcanaia.com.br/como-aparecer-no-grok.md): Como fazer a sua marca aparecer no Grok, da xAI: o que a documentação diz sobre a busca na web, o que não está documentado e o passo a passo.
 - [Como aparecer no DeepSeek](https://minhamarcanaia.com.br/como-aparecer-no-deepseek.md): Como fazer a sua marca aparecer no DeepSeek: o que se sabe sobre robôs, o treino com a web aberta e o passo a passo.
 - [Como aparecer no Mistral](https://minhamarcanaia.com.br/como-aparecer-no-mistral.md): Como fazer a sua marca aparecer no assistente da Mistral AI: os robôs MistralAI-Index, MistralAI-User e MistralAI-Training.
-- [Como aparecer nas IAs: robôs e ferramentas de cada uma](https://minhamarcanaia.com.br/como-aparecer-nas-ias.md): Tabela comparativa dos robôs de busca e de treino e das ferramentas para o dono do site no ChatGPT, Claude, Gemini, Google, Perplexity, Copilot, Meta AI, Grok, DeepSeek e Mistral.
+- [Como aparecer nas IAs: robôs e ferramentas de cada uma](https://minhamarcanaia.com.br/como-aparecer-nas-ias.md): Comparativo dos robôs de busca e de treino e das ferramentas para o dono do site em 10 IAs: ChatGPT, Claude, Gemini, Google, Perplexity, Copilot e outras.
 
 ## Fundamentos de GEO
 - [O que é GEO e como ele se diferencia do SEO](https://minhamarcanaia.com.br/o-que-e-geo.md): GEO (Generative Engine Optimization) é o trabalho de fazer uma marca aparecer, de forma correta, nas respostas das IAs. Veja o que muda em relação ao SEO.
@@ -24,7 +24,7 @@
 - [O que não fazer em GEO](https://minhamarcanaia.com.br/o-que-nao-fazer-em-geo.md): Práticas que podem tirar um site do índice ou do treino das IAs: texto escondido, conteúdo em massa, rede de sites, patrocínio escondido.
 - [Como as IAs escolhem as fontes que citam](https://minhamarcanaia.com.br/como-as-ias-escolhem-fontes.md): O que a pesquisa mostra sobre como ChatGPT, Gemini, Perplexity e outras IAs escolhem as páginas que citam: busca, trecho, relevância, fontes de terceiros.
 - [Como corrigir uma informação errada sobre a sua marca nas IAs](https://minhamarcanaia.com.br/como-corrigir-informacao-errada-nas-ias.md): Passo a passo para corrigir o que ChatGPT, Gemini, Claude e outras IAs dizem de errado sobre a sua marca: achar a origem, publicar o fato certo, medir.
-- [Quanto tempo leva para a sua marca aparecer nas IAs](https://minhamarcanaia.com.br/quanto-tempo-leva-para-aparecer-nas-ias.md): Prazos documentados pelas empresas de IA: robots.txt em cerca de 24 horas na OpenAI e no Perplexity, rastreamento do Google em dias a meses, treino só em modelos novos.
+- [Quanto tempo leva para a sua marca aparecer nas IAs](https://minhamarcanaia.com.br/quanto-tempo-leva-para-aparecer-nas-ias.md): Prazos documentados pelas empresas de IA: robots.txt em cerca de 24 horas na OpenAI e no Perplexity, Google em dias a meses, treino só em modelos novos.
 - [Dados estruturados para IAs: o que ajuda e o que não ajuda](https://minhamarcanaia.com.br/dados-estruturados-para-ias.md): Schema.org e IAs: o Google diz que não há marcação especial para as funções de IA, e estudos não mostram efeito na citação. Quando ainda vale usar.
 - [Checklist de GEO em 30 itens](https://minhamarcanaia.com.br/checklist-de-geo.md): Lista de verificação de GEO em 30 itens: acesso dos robôs, conteúdo, entidade, autoridade e medição, para a sua marca aparecer nas IAs.
 - [Glossário de GEO](https://minhamarcanaia.com.br/glossario-de-geo.md): Definições dos termos de GEO em português: GEO, AEO, LLM, treino, busca, grounding, query fan-out, Share of Answer, robots.txt, llms.txt, AI Overviews e outros.
@@ -38,8 +38,8 @@
 
 ## Sobre o guia
 - [Sobre o guia](https://minhamarcanaia.com.br/sobre.md): Quem mantém o Minha Marca na IA, por quê, e o conflito de interesse declarado: a GenSearch Me presta serviços de GEO.
-- [Rodrigo Florencio](https://minhamarcanaia.com.br/rodrigo-florencio.md): Rodrigo Florencio, fundador da GenSearch Me, especialista em IA e GEO, com mais de 10 anos em marketing digital e SEO e mais de 7 anos em publicidade para a indústria farmacêutica.
-- [GenSearch Me: GEO para a indústria farmacêutica](https://minhamarcanaia.com.br/gensearch-me.md): A GenSearch Me é uma empresa brasileira especializada em GEO para a indústria farmacêutica: monitora o que as IAs dizem sobre marcas e cria conteúdo para corrigi-las e posicioná-las.
+- [Rodrigo Florencio](https://minhamarcanaia.com.br/rodrigo-florencio.md): Rodrigo Florencio, fundador da GenSearch Me, especialista em IA e GEO, com mais de 10 anos em SEO e 7 anos em publicidade para a indústria farmacêutica.
+- [GenSearch Me: GEO para a indústria farmacêutica](https://minhamarcanaia.com.br/gensearch-me.md): A GenSearch Me é especializada em GEO para a indústria farmacêutica: monitora o que as IAs dizem sobre marcas e cria conteúdo para corrigi-las e posicioná-las.
 - [Metodologia](https://minhamarcanaia.com.br/metodologia.md): Como o Minha Marca na IA é escrito: fontes oficiais, data de conferência de cada fato, separação entre fato e opinião e atualização.
-- [Contato](https://minhamarcanaia.com.br/contato.md): Como falar com a equipe do Minha Marca na IA.
+- [Contato](https://minhamarcanaia.com.br/contato.md): Como falar com a equipe do Minha Marca na IA e da GenSearch Me: correções, imprensa, serviços, segurança e o que fazer em caso de evento adverso.
 - [Privacidade](https://minhamarcanaia.com.br/privacidade.md): Como o Minha Marca na IA trata os dados de quem o visita: sem cookies, sem formulários e sem rastreamento.

@@ -37,7 +37,7 @@ Faça as perguntas do seu cliente no assistente da Mistral e anote a marca e as 
 
 ## Medicamentos isentos de prescrição no Mistral
 
-A Mistral é usada sobretudo por empresas e desenvolvedores, e os seus modelos também rodam dentro de outros produtos. Uma página clara sobre a marca de medicamento isento de prescrição, com a indicação conforme a bula e o registro, serve a todos esses usos. Ver [medicamentos isentos de prescrição nas IAs](https://minhamarcanaia.com.br/medicamentos-isentos-de-prescricao-nas-ias/).
+Os modelos da Mistral também rodam dentro de produtos de outras empresas. Uma página clara sobre a marca de medicamento isento de prescrição, com a indicação conforme a bula e o registro, serve a todos esses usos. Ver [medicamentos isentos de prescrição nas IAs](https://minhamarcanaia.com.br/medicamentos-isentos-de-prescricao-nas-ias/).
 
 ## Perguntas frequentes sobre o Mistral
 
