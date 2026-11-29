@@ -1,0 +1,17 @@
+// Minha Marca na IA: site 100% estático (Cloudflare Workers Static Assets, sem script).
+// A pasta public/ é gerada fora deste repositório, por sites/Laboratorio-GEO/site/montar.py --publicar --saida <este repo>/public.
+// Publicação: só pelo merge na branch main (Workers Builds). Outras branches viram prévia em workers.dev, com noindex.
+{
+  "name": "minhamarcanaia",
+  "compatibility_date": "2026-11-29",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  },
+  "routes": [
+    { "pattern": "minhamarcanaia.com.br", "custom_domain": true }
+  ],
+  "workers_dev": false,
+  "preview_urls": true
+}
