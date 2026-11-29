@@ -24,9 +24,9 @@ Para posicionar um medicamento isento de prescrição (MIP) nas IAs, a marca pre
 
 ## Fontes
 
-- [Anvisa. RDC 96/2008, propaganda, publicidade e informação de medicamentos](https://www.gov.br/anvisa/pt-br), consultada em 15/11/2026
+- [Anvisa. RDC 96/2008, propaganda, publicidade e informação de medicamentos (texto original na Biblioteca Virtual em Saúde)](https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2008/res0096_17_12_2008.html), consultada em 29/11/2026
 - [CONAR. Código Brasileiro de Autorregulamentação Publicitária, Anexo I (produtos farmacêuticos isentos de prescrição)](https://www.conar.org.br/codigos), consultada em 15/11/2026
-- [Anvisa. Lista de Medicamentos Isentos de Prescrição: IN 285/2024, atualizada pelas IN 388/2025 e IN 404/2025](https://www.gov.br/anvisa/pt-br), consultada em 15/11/2026
+- [Anvisa. Lista de Medicamentos Isentos de Prescrição: IN 285/2024, atualizada pelas IN 388/2025 e IN 404/2025](https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/medicamentos/medicamentos-isentos-de-prescricao/lista-de-medicamentos-isentos-de-prescricao-lmip), consultada em 29/11/2026
 
 ## Sobre o autor
 
