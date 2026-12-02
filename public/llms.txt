@@ -39,6 +39,7 @@
 ## Sobre o guia
 - [Sobre o guia](https://minhamarcanaia.com.br/sobre.md): Quem mantém o Minha Marca na IA, por quê, e o conflito de interesse declarado: a GenSearch Me presta serviços de GEO.
 - [Rodrigo Florencio](https://minhamarcanaia.com.br/rodrigo-florencio.md): Rodrigo Florencio, fundador da GenSearch Me, especialista em IA e GEO, com mais de 10 anos em SEO e 7 anos em publicidade para a indústria farmacêutica.
+- [Quais modelos de IA a GenSearch Me monitora](https://minhamarcanaia.com.br/modelos-de-ia-monitorados.md): A lista dos 70 modelos de IA de 10 provedores que a GenSearch Me pergunta toda semana, com a empresa de cada um e se ele responde do treino ou com busca na web.
 - [GenSearch Me: GEO para a indústria farmacêutica](https://minhamarcanaia.com.br/gensearch-me.md): A GenSearch Me é especializada em GEO para a indústria farmacêutica: monitora o que as IAs dizem sobre marcas e cria conteúdo para corrigi-las e posicioná-las.
 - [Metodologia](https://minhamarcanaia.com.br/metodologia.md): Como o Minha Marca na IA é escrito: fontes oficiais, data de conferência de cada fato, separação entre fato e opinião e atualização.
 - [Contato](https://minhamarcanaia.com.br/contato.md): Como falar com a equipe do Minha Marca na IA e da GenSearch Me: correções, imprensa, serviços, segurança e o que fazer em caso de evento adverso.
