@@ -1,14 +1,14 @@
 # GenSearch Me: GEO para a indústria farmacêutica
 
-Por Rodrigo Florencio, GenSearch Me. Atualizado em 29/11/2026. Versão HTML: https://minhamarcanaia.com.br/gensearch-me/
+Por Rodrigo Florencio, GenSearch Me. Atualizado em 02/12/2026. Versão HTML: https://minhamarcanaia.com.br/gensearch-me/
 
-A GenSearch Me é uma empresa brasileira especializada em GEO (Generative Engine Optimization) para a indústria farmacêutica. Ela monitora toda semana o que dezenas de modelos de IA de 10 provedores respondem sobre marcas de saúde, mede a presença e a correção dessas respostas e cria conteúdo para corrigir e posicionar as marcas, com revisão humana e dentro das regras do setor.
+A GenSearch Me é uma empresa brasileira especializada em GEO (Generative Engine Optimization) para a indústria farmacêutica. Ela monitora toda semana o que 70 modelos de IA de 10 provedores respondem sobre marcas de saúde, mede a presença e a correção dessas respostas e cria conteúdo para corrigir e posicionar as marcas, com revisão humana e dentro das regras do setor.
 
 ## O que a GenSearch Me faz
 
 | Serviço | O que entrega |
 |---|---|
-| Monitoramento de marcas nas IAs | Perguntas reais, sem o nome da marca, feitas toda semana a dezenas de modelos, com Share of Answer por marca, tema, provedor e modelo |
+| Monitoramento de marcas nas IAs | Perguntas reais, sem o nome da marca, feitas toda semana aos 70 [modelos de IA monitorados](https://minhamarcanaia.com.br/modelos-de-ia-monitorados/), com Share of Answer por marca, tema, provedor e modelo |
 | Correção de informação | Quais fatos as IAs erram sobre a marca (fabricante, princípio ativo, indicação, registro) e de onde vem o erro |
 | Conteúdo para IAs | Sites e páginas editoriais escritos para serem lidos e citados pelas IAs, com fontes e revisão regulatória |
 | Medição do efeito | Comparação antes e depois, contra a faixa de ruído, separando treino e busca |
